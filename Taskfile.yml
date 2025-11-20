@@ -1,0 +1,17 @@
+version: "3"
+
+tasks:
+  dev:
+    desc: Start Temporal Server and worker.
+    cmds:
+      - devenv up
+
+  workflow:start:
+    desc: Start the workflow
+    cmds:
+      - go run starter/main.go
+
+  test:
+    desc: Run tests
+    cmds:
+      - go test ./...
